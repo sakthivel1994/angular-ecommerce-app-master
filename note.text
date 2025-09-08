@@ -1,0 +1,17 @@
+npm install mysql2
+npm i cross-env
+npm install postcss@8.4.31 --save-dev
+
+
+-----------------------------run------------------------
+cd folder-name
+cd backend
+npm run install
+cd.. // return to folder-name
+cd client
+npm run install
+
+npm run dev
+
+
+ng serve
